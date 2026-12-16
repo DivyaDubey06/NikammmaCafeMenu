@@ -7,7 +7,7 @@
 window.CAFE = {
   name: "Nikammma Café",
   tagline: "Eat. Play. Do Nothing.",
-  whatsappNumber: "916398351711",   // country code + number, digits only
+  whatsappNumber: "917017615052",   // country code + number, digits only
   phoneDisplay: "63983 51711",
   priceNote: "Prices are for quarter",
   currency: "₹",
